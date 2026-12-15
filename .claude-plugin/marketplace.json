@@ -1,0 +1,14 @@
+{
+  "name": "sakura-skills",
+  "metadata": { "description": "Personal agent skills by Sakura4036, including html-deck for teaching slides." },
+  "owner": {
+    "name": "Sakura4036"
+  },
+  "plugins": [
+    {
+      "name": "sakura-skills",
+      "source": "./",
+      "description": "Personal agent skills by Sakura4036, including html-deck for teaching slides."
+    }
+  ]
+}

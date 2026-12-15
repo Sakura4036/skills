@@ -2,9 +2,9 @@
   "version": "0.0.1",
   "configurations": [
     {
-      "name": "explainer-deck-demo",
+      "name": "html-deck-demo",
       "runtimeExecutable": "python3",
-      "runtimeArgs": ["-m", "http.server", "8811", "--directory", "skills/explainer-deck/assets/template"],
+      "runtimeArgs": ["-m", "http.server", "8811", "--directory", "tests/cases/demo"],
       "port": 8811
     }
   ]

@@ -1,0 +1,16 @@
+{
+  "name": "sakura-skills",
+  "plugins": [
+    {
+      "name": "sakura-skills",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      },
+      "category": "Development"
+    }
+  ]
+}

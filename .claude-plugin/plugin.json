@@ -1,0 +1,10 @@
+{
+  "name": "sakura-skills",
+  "version": "0.1.0",
+  "description": "Personal agent skills by Sakura4036, including html-deck for teaching slides.",
+  "license": "MIT",
+  "author": {
+    "name": "Sakura4036"
+  },
+  "repository": "https://github.com/Sakura4036/skills"
+}
