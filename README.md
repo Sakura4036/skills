@@ -16,6 +16,12 @@ npx skills add Sakura4036/skills --global --agent codex --skill html-deck
 $html-deck 给刚学前端的同学讲浏览器缓存。用两次打开同一张首页的例子，解释第二次还要不要下载。
 ```
 
+想先试讲示例，可以在仓库根目录运行以下命令，再打开 `tests/cases/demo/index.html` 或启动 Claude Code 的 `html-deck-demo` 预览。
+
+```sh
+python3 skills/html-deck/scripts/new_deck.py tests/cases/demo
+```
+
 ## 安装整个集合
 
 Codex：
